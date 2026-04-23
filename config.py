@@ -1,0 +1,9 @@
+import os
+
+
+CHROME_USER_DATA_DIR = os.getenv("CHROME_USER_DATA_DIR", "")
+CHROME_PROFILE_DIRECTORY = os.getenv("CHROME_PROFILE_DIRECTORY", "")
+HEADLESS = os.getenv("HEADLESS", "False").lower() == "true"
+
+MAX_RESULTS_PER_SOURCE = 10
+DEFAULT_WAIT_SECONDS = 20
